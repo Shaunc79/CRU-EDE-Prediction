@@ -1,3 +1,17 @@
+# Notice
+
+**Shaun Cleary, Quantrex Systems** — 1 December 2026
+
+The 3 May 2026 version, *Early Dark Energy from a Discrete Causal Substrate: A Falsifiable rs = 142.8 Mpc Prediction from Causal Resonance Unification* (https://doi.org/10.5281/zenodo.19996261), is superseded, and its rs = 142.8 Mpc prediction is withdrawn.
+
+The current revision is *Non-minimally Coupled Axion Early Dark Energy in the Horndeski Class* (26 November 2026), https://doi.org/10.5281/zenodo.24547861.
+
+The code and data for the 26 November 2026 revision are not yet public in this repository.
+
+The text below is the original repository README. It has not been revised and still describes the withdrawn 3 May 2026 version.
+
+---
+
 # Causal Resonance Unification — Early Dark Energy Prediction
 
 **Author:** Shaun M. Cleary | Physics Enthusiast and Independent Researcher | The Cleary Group LLC, Chicago, IL
