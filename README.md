@@ -6,6 +6,8 @@ The 3 May 2026 version, *Early Dark Energy from a Discrete Causal Substrate: A F
 
 The current revision is *Non-minimally Coupled Axion Early Dark Energy in the Horndeski Class* (26 November 2026), https://doi.org/10.5281/zenodo.24547861.
 
+An erratum and withdrawal notice for the 3 May 2026 version is published as a separate record: https://doi.org/10.5281/zenodo.24754512.
+
 The code and data for the 26 November 2026 revision are not yet public in this repository.
 
 The text below is the original repository README. It has not been revised and still describes the withdrawn 3 May 2026 version.
