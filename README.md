@@ -10,13 +10,13 @@ An erratum and withdrawal notice for the 3 May 2026 version is published as a se
 
 The code and data for the 26 November 2026 revision are not yet public in this repository.
 
-The text below is the original repository README. Apart from the notice in its Framework Summary section, it has not been revised and still describes the withdrawn 3 May 2026 version.
+The text below is the original repository README, revised on 3 December 2026 to mark the 3 May 2026 prediction withdrawn. Apart from those changes and the notice in its Framework Summary section, it still describes the withdrawn 3 May 2026 version.
 
 ---
 
 # Causal Resonance Unification — Early Dark Energy Prediction
 
-**Author:** Shaun M. Cleary | Physics Enthusiast and Independent Researcher | The Cleary Group LLC, Chicago, IL
+**Author:** Shaun M. Cleary | Quantrex Systems | ORCID 0009-0007-9962-4882
 
 **Submitted:** May 2026 
 
@@ -24,21 +24,11 @@ The text below is the original repository README. Apart from the notice in its F
 
 ---
 
-## The Prediction
+## The withdrawn 3 May 2026 prediction
 
-Causal Resonance Unification (CRU) is a theoretical framework in which spacetime, gravity, and matter emerge from a directed acyclic graph (DAG) of Planck-scale causal events. The CRU scalar field φ(x) — the continuum limit of the causal asymmetry at DAG vertices — acts as early dark energy (EDE) near matter-radiation equality with an axion-like potential V(φ) = V₀(1−cos(φ/f))³.
+Causal Resonance Unification (CRU) is the theoretical framework on which the withdrawn 3 May 2026 version was based. In that version, a scalar field φ(x) with an axion-like potential V(φ) = V₀(1−cos(φ/f))³ was proposed to act as early dark energy (EDE) near matter-radiation equality.
 
-**Primary falsifiable prediction:**
-
-| Observable | ΛCDM | CRU Prediction | Shift |
-|---|---|---|---|
-| Sound horizon rₛ | 149.3 Mpc | **142.8 Mpc** | −4.1% |
-| CMB first peak ℓ₁ | 220 | 228–231 | +9 multipoles |
-| D_V/rₛ (all DESI bins) | baseline | +4.1% uniform | detectable ~6σ |
-| fσ₈ suppression | baseline | −1.25% | ~3σ DESI RSD |
-| H₀ | 67.4 km/s/Mpc | 68.5–69.5 km/s/Mpc | partial H₀ tension relief |
-
-Validated within 0.3% of the Poulin et al. (2018) formula for n=3 EDE: Δrₛ/rₛ = −√(f_ede/3) at f_ede = 0.5%.
+The rₛ = 142.8 Mpc prediction table that stood here is withdrawn. See the 26 November 2026 paper, https://doi.org/10.5281/zenodo.24547861, and the erratum, https://doi.org/10.5281/zenodo.24754512.
 
 ---
 
@@ -65,9 +55,9 @@ Two open problems in the broader framework (three fermion generations; absolute 
 
 A three-round numerical audit was conducted. Major errors identified and corrected include:
 
-- Sound horizon: 112 Mpc (earliest draft) → 142.8 Mpc (corrected via Poulin 2018 formula)
+- Sound horizon: 112 Mpc (earliest draft) → 142.8 Mpc (corrected via Poulin 2018 formula) (withdrawn; see the erratum, https://doi.org/10.5281/zenodo.24754512)
 - Scalar field mass: ~10¹⁵ eV → ~3.4×10⁻²⁸ eV (45-order-of-magnitude error corrected)
-- Linear approximation Δrₛ/rₛ ≈ −0.5 f_ede replaced with correct formula −√(f_ede/3)
+- Linear approximation Δrₛ/rₛ ≈ −0.5 f_ede replaced with correct formula −√(f_ede/3) (withdrawn; see the erratum, https://doi.org/10.5281/zenodo.24754512)
 - Gauss-Bonnet label corrected to Regge-calculus continuum limit
 
 Full audit trail documented in Appendix A of the manuscript.
@@ -87,7 +77,7 @@ Full audit trail documented in Appendix A of the manuscript.
 
 If you use or reference this work:
 
-> Cleary, S. M. (2026). *Early Dark Energy from a Discrete Causal Substrate: A Falsifiable rₛ = 142.8 Mpc Prediction from Causal Resonance Unification*. Zenodo. https://doi.org/10.5281/zenodo.19996261
+> Cleary, Shaun M. (2026). *Non-minimally Coupled Axion Early Dark Energy in the Horndeski Class*. Preprint. Zenodo. https://doi.org/10.5281/zenodo.24547861
 
 ---
 
