@@ -10,7 +10,7 @@ An erratum and withdrawal notice for the 3 May 2026 version is published as a se
 
 The code and data for the 26 November 2026 revision are not yet public in this repository.
 
-The text below is the original repository README. It has not been revised and still describes the withdrawn 3 May 2026 version.
+The text below is the original repository README. Apart from the notice in its Framework Summary section, it has not been revised and still describes the withdrawn 3 May 2026 version.
 
 ---
 
@@ -55,13 +55,7 @@ This prediction is falsified if ANY of the following occur:
 
 ## Framework Summary
 
-CRU derives all known physics from a single microscopic structure: a directed acyclic graph of Planck-scale causal events. Key results:
-
-- **Gravity:** Emerges from DAG Ollivier-Ricci curvature → Einstein-Hilbert action
-- **Scalar field:** Emerges from causal asymmetry at DAG vertices → EDE + mass generation
-- **Gauge structure:** DAG edge holonomies → Yang-Mills gauge theory (full derivation in progress)
-- **Unitarity:** Structural consequence of DAG acyclicity — no closed causal loops
-- **Black hole entropy:** S = A/4Gℏ derived from DAG edge crossing count at horizons
+Notice: the original Framework Summary stated that CRU 'derives all known physics from a single microscopic structure' and presented as results of that structure: gravity (the Einstein–Hilbert action), a scalar field giving early dark energy and mass generation, Yang–Mills gauge structure (marked there as 'full derivation in progress'), unitarity as a structural consequence of acyclicity, and black-hole entropy S = A/4Gℏ. None of these is Established. The current revision (https://doi.org/10.5281/zenodo.24547861) models early dark energy phenomenologically, in the Horndeski class, and claims none of these derivations. That v1 language is retired; see https://doi.org/10.5281/zenodo.20321121 (Version notice and Appendix A.4). The withdrawal of the rₛ = 142.8 Mpc prediction is in the erratum https://doi.org/10.5281/zenodo.24754512.
 
 Two open problems in the broader framework (three fermion generations; absolute cosmological constant magnitude) do not affect the EDE prediction, which is self-contained within the scalar field sector.
 
